@@ -4,7 +4,7 @@ Date: 2026-06-03
 
 ## 1. Product Goal
 
-LingoLift is a native macOS app that helps an AI PhD user improve English reading and writing during real work. It should support two primary needs:
+LingoLift is a native macOS app that helps researchers, students, and technical writers improve English reading and writing during real work. It should support two primary needs:
 
 - When the user wants to express an idea in English but does not know how, LingoLift suggests idiomatic expressions and can insert or replace text after confirmation.
 - When the user reads papers, documentation, AI chat, or technical text, LingoLift translates and explains the passage in a teaching-oriented way.
@@ -133,7 +133,7 @@ Conceptual payload:
   "mode_hint": "express",
   "input_text": "...",
   "available_patterns": ["express", "teach_translate", "ask_followup"],
-  "user_profile": "AI PhD student improving English reading and writing for research work.",
+  "user_profile": "Researcher or technical writer improving English reading and writing for academic and engineering work.",
   "output_contract": {
     "must_return_json": true,
     "must_choose_pattern": true,

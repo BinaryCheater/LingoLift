@@ -2,7 +2,7 @@
 
 ## Product Intent
 
-LingoLift is a native macOS English expression and teaching assistant for an AI PhD user who wants to reduce dependency on ordinary translation tools and improve real English reading and writing ability.
+LingoLift is a native macOS English expression and teaching assistant for researchers, students, and technical writers who want to reduce dependency on ordinary translation tools and improve real English reading and writing ability.
 
 The product is not a generic translator. It should help the user:
 
@@ -34,7 +34,7 @@ The product is not a generic translator. It should help the user:
 - Provider configuration should be expressed as `baseURL`, `apiKey`, `model`, optional headers, timeout, temperature, and provider capability flags.
 - API keys should be stored in Keychain, not plain local preferences.
 - Do not put prompt construction in views. Keep it in a PatternEngine/service layer.
-- Prefer local SQLite for favorite items and learning archive data.
+- Prefer a local persistent store for favorite items and learning archive data; SQLite is the planned long-term storage direction.
 
 ## Pattern Engine
 
